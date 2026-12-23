@@ -9,6 +9,9 @@
   </p>
 
   <p>
+    <a href="https://github.com/Romeu-q/crips/releases/latest">
+      <img src="https://img.shields.io/badge/Download-Windows%20x64-7C5CFF?style=for-the-badge&logo=windows" alt="Download Windows x64" />
+    </a>
     <img src="https://img.shields.io/badge/Rust-2024-orange?style=for-the-badge&logo=rust" alt="Rust" />
     <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows" alt="Windows" />
     <img src="https://img.shields.io/badge/GPU%20Encode-AMF%20%7C%20NVENC%20%7C%20QSV-7C5CFF?style=for-the-badge" alt="GPU Encode" />
@@ -16,6 +19,14 @@
     <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License" />
   </p>
 </div>
+
+---
+
+## 📥 Download
+
+Baixe a versão mais recente pronta para rodar (executável portátil, sem precisar instalar nem baixar FFmpeg):
+
+👉 **[Baixar Crips para Windows (x64)](https://github.com/Romeu-q/crips/releases/latest)**
 
 ---
 
